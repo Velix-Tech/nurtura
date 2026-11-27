@@ -1,0 +1,22 @@
+{
+  "name": "nurtura",
+  "private": true,
+  "packageManager": "pnpm@12.11.2",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "db:start": "bash scripts/dev-db.sh start",
+    "db:stop": "bash scripts/dev-db.sh stop",
+    "db:migrate": "pnpm --filter @nurtura/api db:migrate",
+    "dev:api": "pnpm --filter @nurtura/api dev",
+    "dev:worker": "pnpm --filter @nurtura/api dev:worker",
+    "dev:web": "pnpm --filter @nurtura/school-web dev",
+    "dev:console": "pnpm --filter @nurtura/platform-console dev"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  }
+}
